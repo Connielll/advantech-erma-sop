@@ -4,7 +4,7 @@
 [![License](https://img.shields.io/badge/Advantech-Authorized%20Service%20Only-004280?style=flat)](https://erma.advantech.com.tw/Pro/Home/ServiceCenter)
 [![Languages](https://img.shields.io/badge/i18n-zh--TW%20%7C%20EN%20%7C%20JA-10b981?style=flat)](#)
 
-本專案將研華科技（Advantech）14 份傳統靜態維修 SOP 文件（包含客戶報修、倉儲點收、工程維修、料件領退與反查工具等），全面解構、重組並開發為一體化的**「遊戲化互動式技能樹（Interactive Skill Tree）」**。
+本專案將研華科技（Advantech）傳統維修 SOP 文件（包含客戶報修、倉儲點收、工程維修、料件領退與反查工具等），全面解構、重組並開發為一體化的**「遊戲化互動式技能樹（Interactive Skill Tree）」**。
 
 透過明確的技能進度階梯、沉著精確的工業級界面（Unslopped Industrial Design）、實機操作影片與高解析度截圖引導，協助外部授權維修夥伴（如客戶端工程師）無痛自助完成 eRMA 各項系統流程，大幅降低日常溝通成本與誤操作率。
 
@@ -41,7 +41,7 @@ python -m http.server 8080
 
 ### 1. 角色路線篩選 (Track Filters)
 頂部快速導覽列提供 4 大權限維度，一鍵聚焦所屬職責任務：
-* **全覽技能樹 (All Skills)**：展開全部 18 個技能節點與 5 大推進階梯。
+* **全覽技能樹 (All Skills)**：展開全部 13 個核心技能節點與 5 大推進階梯。
 * **客戶報修路線 (Customer)**：帳號註冊開通、線上報修申請、DOA 急件處理。
 * **倉庫點收路線 (Warehouse)**：貨故收件點收、外箱條碼列印、發貨出庫。
 * **工程維修路線 (Engineering)**：工程初檢分流、BOM 物料領退、檢驗報廢、維修工時收費。
@@ -99,7 +99,7 @@ python -m http.server 8080
 
 ## 🔄 後續新增動態示範指引
 
-若您需要為後續技能節點（#03～#18）補充動態錄影：
+若您需要為後續技能節點（#03～#13）補充動態錄影：
 1. 錄製 5~10 秒之操作短片（建議解析度約 800~1000px 寬，15~20 fps）。
 2. 將 `.mp4` 存入 `media/videos/`（如 `03_child_rma.mp4`）。
 3. 執行 Git 提交與推送：
